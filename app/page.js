@@ -16,7 +16,7 @@ export default function HomePage() {
             </p>
             <div className="hero-actions">
               <Link className="btn btn-primary" href="/about">Read Our Story</Link>
-              <Link className="btn btn-secondary" href="/menu">Menu</Link>
+              <Link className="btn btn-secondary" href="/packages">Event Packages</Link>
               <Link className="btn btn-secondary" href="/contact">Contact Us</Link>
             </div>
           </div>
@@ -55,6 +55,23 @@ export default function HomePage() {
             Want updates first? Follow us on Instagram at{" "}
             <a href="https://instagram.com/tinroof.coffeeco">@tinroof.coffeeco</a>.
           </p>
+        </div>
+      </section>
+
+      <section className="section section-soft">
+        <div className="container">
+          <p className="eyebrow">Private Events &amp; Coffee Catering</p>
+          <h2>Bring a little Tin Roof to your next gathering.</h2>
+          <p>
+            From wedding celebrations to corporate events, we bring handcrafted
+            coffee, friendly service, and our mobile coffee trailer right to you.
+            Packages start at $350.
+          </p>
+          <div className="hero-actions">
+            <Link className="btn btn-primary" href="/packages#weddings">Wedding Packages</Link>
+            <Link className="btn btn-secondary" href="/packages#corporate">Corporate Packages</Link>
+            <Link className="btn btn-secondary" href="/packages#inquire">Inquire About Your Event</Link>
+          </div>
         </div>
       </section>
 

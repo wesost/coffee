@@ -29,6 +29,7 @@ export default function RootLayout({ children }) {
             <nav className="main-nav" aria-label="Primary">
               <Link href="/">Home</Link>
               <Link href="/events">Upcoming Events</Link>
+              <Link href="/packages">Packages</Link>
               <Link href="/about">Our Story</Link>
               <Link href="/contact">Contact</Link>
             </nav>

@@ -26,6 +26,11 @@ export default function Page() {
               <a href="https://instagram.com/tinroof.coffeeco">@tinroof.coffeeco</a>
             </p>
             <p>
+              Planning an event? See our{" "}
+              <a href="/packages">catering packages</a> or{" "}
+              <a href="/packages#inquire">send an event inquiry</a>.
+            </p>
+            <p>
               We are currently finalizing regular service hours and location details.
               Stay tuned on Instagram for the latest updates.
             </p>
