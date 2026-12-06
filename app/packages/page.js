@@ -139,6 +139,7 @@ export default function PackagesPage() {
             Each package includes our mobile coffee trailer, two hours of
             service, a curated drink menu, and a set number of drinks.
           </p>
+          <p>Inquire about event below.</p>
           <div className="cards">
             {generalPackages.map((pkg) => (
               <article className="card package-card" key={pkg.name}>
